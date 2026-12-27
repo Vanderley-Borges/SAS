@@ -1,0 +1,88 @@
+                                                   The Jenner System               08:03 Sunday, December 27, 2026     1
+
+
+                                                  The ANOVA Procedure
+                                                Class Level Information   
+
+                                              Class       Levels  Values  
+                                              --------  --------  --------
+                                              racoes           4  1 2 3 4 
+
+                                         Number of Observations Read        20
+                                         Number of Observations Used        20
+
+                                                 Dependent Variable: gp
+
+                    Source                  DF  Sum of Squares     Mean Square    F Value     Pr > F
+                    --------------------------------------------------------------------------------
+                    racoes                   3        823.7500        274.5833       3.99     0.0267
+                    Error                   16       1100.0000         68.7500
+                    Corrected Total         19       1923.7500
+
+                                   R-Square: 0.4282  Root MSE: 8.2916  Mean: 29.7500
+
+
+                                   Level of                -----------gp------------
+                                   racoes                N         Mean      Std Dev
+
+                                   1                     5      26.0000       8.5440
+                                   2                     5      39.0000       5.1478
+                                   3                     5      32.0000       9.9499
+                                   4                     5      22.0000       8.7464
+
+
+                                     Levene's Test for Homogeneity of gp Variance
+                                     ANOVA of Absolute Deviations from Group Means
+
+                     Source               DF   Sum of Squares      Mean Square   F Value     Pr > F
+                     ------------------------------------------------------------------------------
+                     racoes                3          50.2000          16.7333      1.76     0.1950
+                     Error                16         152.0000           9.5000
+
+
+
+                                                   The Jenner System               08:03 Sunday, December 27, 2026     2
+
+
+                                                  The ANOVA Procedure
+                                                Class Level Information   
+
+                                              Class       Levels  Values  
+                                              --------  --------  --------
+                                              racoes           4  1 2 3 4 
+
+                                         Number of Observations Read        20
+                                         Number of Observations Used        20
+
+                                                 Dependent Variable: gp
+
+                    Source                  DF  Sum of Squares     Mean Square    F Value     Pr > F
+                    --------------------------------------------------------------------------------
+                    racoes                   3        823.7500        274.5833       3.99     0.0267
+                    Error                   16       1100.0000         68.7500
+                    Corrected Total         19       1923.7500
+
+                                   R-Square: 0.4282  Root MSE: 8.2916  Mean: 29.7500
+
+
+                                            Student-Newman-Keuls Test for gp
+
+                       Alpha                                          0.05
+                       Error Degrees of Freedom                       16
+                       Error Mean Square                              68.750000
+                       Number of Means                                       2        3        4
+                       Critical Range                                  11.1169  13.5314  15.0033
+
+                              Means with the same letter are not significantly different.
+
+                                        SNK Grouping         Mean      N  racoes
+
+                                                 A      39.0000      5  2
+                                                 A
+                                               B A      32.0000      5  3
+                                               B A
+                                               B A      26.0000      5  1
+                                               B
+                                               B        22.0000      5  4
+
+

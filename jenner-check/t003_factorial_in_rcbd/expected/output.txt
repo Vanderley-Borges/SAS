@@ -1,0 +1,29 @@
+                                                   The Jenner System               08:03 Sunday, December 27, 2026     1
+
+
+                                                  The ANOVA Procedure
+                                                Class Level Information   
+
+                                              Class       Levels  Values  
+                                              --------  --------  --------
+                                              A                2  0 20    
+                                              T                2  10 20   
+                                              bloco            4  1 2 3 4 
+
+                                         Number of Observations Read        16
+                                         Number of Observations Used        16
+
+                                                Dependent Variable: prod
+
+                    Source                  DF  Sum of Squares     Mean Square    F Value     Pr > F
+                    --------------------------------------------------------------------------------
+                    bloco                    3         37.8275         12.6092       3.01     0.0871
+                    A                        1        131.1025        131.1025      31.30     0.0003
+                    T                        1         12.6025         12.6025       3.01     0.1169
+                    A*T                      1         27.5625         27.5625       6.58     0.0304
+                    Error                    9         37.7025          4.1892
+                    Corrected Total         15        246.7975
+
+                                   R-Square: 0.8472  Root MSE: 2.0467  Mean: 16.9125
+
+

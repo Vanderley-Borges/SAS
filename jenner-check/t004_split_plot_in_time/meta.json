@@ -1,0 +1,7 @@
+{
+  "bundle": "t004_split_plot_in_time",
+  "source_file": "parcela subdividida no tempo.txt",
+  "source_blob_sha": "e54a6bc5504500f95c363ec62c50a1aaa47288ff",
+  "source_commit": "b61e86d8867ff56e58873d4f796174a56ce7d60b",
+  "notes": "Split-plot-in-time ANOVA with TEST statements using bloco*trat and bloco*mes as error terms. Script is a byte-identical copy of the source file."
+}

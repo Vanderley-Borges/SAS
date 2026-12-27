@@ -1,0 +1,7 @@
+{
+  "bundle": "t003_factorial_in_rcbd",
+  "source_file": "fatorial em um DBC.txt",
+  "source_blob_sha": "48e1dff203409959f47c117b543454a7742b8459",
+  "source_commit": "b61e86d8867ff56e58873d4f796174a56ce7d60b",
+  "notes": "Factorial A*T in a randomized block design with PROC ANOVA, 16 inline observations. Script is a byte-identical copy of the source file."
+}
