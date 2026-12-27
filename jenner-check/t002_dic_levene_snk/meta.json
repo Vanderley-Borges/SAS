@@ -1,0 +1,7 @@
+{
+  "bundle": "t002_dic_levene_snk",
+  "source_file": "dic.txt",
+  "source_blob_sha": "7dfa231e800128f7027975fb63139ec470aa33c3",
+  "source_commit": "b61e86d8867ff56e58873d4f796174a56ce7d60b",
+  "notes": "Two PROC ANOVA runs on feed-ration data: Levene homogeneity test and SNK means comparison. Script is a byte-identical copy of the source file."
+}

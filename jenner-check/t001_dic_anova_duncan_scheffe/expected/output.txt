@@ -1,0 +1,76 @@
+                                                   The Jenner System               08:03 Sunday, December 27, 2026     1
+
+
+                                                  The ANOVA Procedure
+                                                Class Level Information    
+
+                                            Class       Levels  Values     
+                                            --------  --------  -----------
+                                            trat             6  A B C D E F
+
+                                         Number of Observations Read        24
+                                         Number of Observations Used        24
+
+                                                 Dependent Variable: Y
+
+                    Source                  DF  Sum of Squares     Mean Square    F Value     Pr > F
+                    --------------------------------------------------------------------------------
+                    trat                     5        760.0000        152.0000       2.81     0.0476
+                    Error                   18        972.0000         54.0000
+                    Corrected Total         23       1732.0000
+
+                                   R-Square: 0.4388  Root MSE: 7.3485  Mean: 52.0000
+
+
+                                                  Scheffe's Test for Y
+
+                                Alpha                                          0.05
+                                Error Degrees of Freedom                       18
+                                Error Mean Square                              54.000000
+                                Critical Value of F                            2.77285
+                                Minimum Significant Difference                 19.3477
+
+                              Means with the same letter are not significantly different.
+
+                                       Scheffe Grouping         Mean      N  trat
+
+                                                A      59.0000      4  A
+                                                A
+                                                A      57.0000      4  B
+                                                A
+                                                A      55.0000      4  F
+                                                A
+                                                A      51.0000      4  E
+                                                A
+                                                A      47.0000      4  D
+                                                A
+                                                A      43.0000      4  C
+
+
+                                           Duncan's Multiple Range Test for Y
+
+           Note: This test controls the Type I comparisonwise error rate, not the experimentwise error rate.
+
+              Alpha                                          0.05
+              Error Degrees of Freedom                       18
+              Error Mean Square                              54.000000
+              Number of Means                                       2        3        4        5        6
+              Critical Range                                  10.9167  11.4540  11.7930  12.0279  12.1997
+
+                              Means with the same letter are not significantly different.
+
+                                       Duncan Grouping         Mean      N  trat
+
+                                                 A      59.0000      4  A
+                                                 A
+                                                 A      57.0000      4  B
+                                                 A
+                                                 A      55.0000      4  F
+                                                 A
+                                               B A      51.0000      4  E
+                                               B A
+                                               B A      47.0000      4  D
+                                               B
+                                               B        43.0000      4  C
+
+

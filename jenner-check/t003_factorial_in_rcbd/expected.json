@@ -1,0 +1,18 @@
+{
+  "_captured_at": "2026-12-27T08:10:00Z",
+  "_captured_run_id": "r_119d45982b794d81916e2134f644b834",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: The data set WORK.FAT has 16 observations and 4 variables.",
+    "NOTE: PROCEDURE ANOVA used (Total process time):"
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}

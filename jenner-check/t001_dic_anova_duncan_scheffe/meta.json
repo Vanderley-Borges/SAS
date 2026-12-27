@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_dic_anova_duncan_scheffe",
+  "source_file": "DIC.COIMBRA.sas",
+  "source_blob_sha": "c43fca7b8f45e9d431de6a2a06db07583cb9099e",
+  "source_commit": "b61e86d8867ff56e58873d4f796174a56ce7d60b",
+  "notes": "Completely randomized design, PROC ANOVA with Duncan and Scheffe means tests, 24 inline observations. Script is a byte-identical copy of the source file."
+}

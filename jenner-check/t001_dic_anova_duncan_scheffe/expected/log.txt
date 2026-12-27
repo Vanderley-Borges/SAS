@@ -1,0 +1,27 @@
+1          /* cap input rows for the captured run */
+2          options obs=100;
+NOTE: Option OBS changed to 100.
+3
+4
+5          data dic;
+6          input trat$ rep Y;
+7          cards;
+32         ;
+33
+
+NOTE: The data set WORK.DIC has 24 observations and 3 variables.
+NOTE: DATA statement used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+34         proc ANOVA;
+35         class trat;
+36         model y = trat;
+37         means trat / duncan scheffe;
+38         run; quit;
+NOTE: PROCEDURE ANOVA used (Total process time):
+      real time           1.38 seconds
+      cpu time            1.38 seconds
+      
+
